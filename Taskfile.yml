@@ -36,6 +36,7 @@ tasks:
       - task: audit:syncthing-mcp-rs
       - task: audit:sysmqttd
       - task: audit:tfa
+      - task: audit:relwatch
 
   audit:adguardhome-mcp-rs:
     desc: Audit adguardhome-mcp-rs formula
@@ -116,3 +117,8 @@ tasks:
     desc: Test all formulas in the tap
     cmds:
       - brew test $(basename -s .rb Formula/*.rb)
+
+  audit:relwatch:
+    desc: Audit relwatch formula
+    cmds:
+      - brew audit nicholaswilde/tap/relwatch
