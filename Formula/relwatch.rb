@@ -8,31 +8,31 @@ class Relwatch < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/nicholaswilde/relwatch/releases/download/v0.1.2/relwatch-0.1.2-aarch64-apple-darwin.tar.gz"
-      sha256 "ddf2d332a4d131326aaf643e2b3f045bcec61cced0da86218242563f075d6152"
+      url "https://github.com/nicholaswilde/relwatch/releases/download/v0.1.3/relwatch-0.1.3-aarch64-apple-darwin.tar.gz"
+      sha256 "30fbb4dcae8f68d9a6c5f084aaf1206ac4137e24461a720278f6e47ee1294b84"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/nicholaswilde/relwatch/releases/download/v0.1.2/relwatch-0.1.2-x86_64-apple-darwin.tar.gz"
-      sha256 "675841c5b82de23d6dde3b146db4b02c0bbbeebca8fb6766d97278a621ef4618"
+      url "https://github.com/nicholaswilde/relwatch/releases/download/v0.1.3/relwatch-0.1.3-x86_64-apple-darwin.tar.gz"
+      sha256 "a0beb8ed254a172f83a4147acf653b5a3f86c9d7918e14c04fc5f237117cac9c"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nicholaswilde/relwatch/releases/download/v0.1.2/relwatch-0.1.2-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "0fe36f3354c49197a6bae3e7379ac5ab34bc0038d467ce171b2ded3b2cb58738"
+      url "https://github.com/nicholaswilde/relwatch/releases/download/v0.1.3/relwatch-0.1.3-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "3101876d82654da0271593945e924a8c947a981cb4002da4590d7e9c94fc9cc3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/nicholaswilde/relwatch/releases/download/v0.1.2/relwatch-0.1.2-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "abbfedcf80c5e1d76a8967224e8aafaf9103a055531fd5fc49ffb14a85b6d78e"
+      url "https://github.com/nicholaswilde/relwatch/releases/download/v0.1.3/relwatch-0.1.3-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "67209c0cb46ad04ad8e0eb5614502c215b3b09ef9aaaf700e1668156bc149968"
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
       if Utils.safe_popen_read("uname", "-m").include?("armv6")
-        url "https://github.com/nicholaswilde/relwatch/releases/download/v0.1.2/relwatch-0.1.2-arm-unknown-linux-musleabi.tar.gz"
-        sha256 "c25ad4d70904c757cbdb8841781ba2a4fb249f97d21b9ad5a0463b79a9a8bbfe"
+        url "https://github.com/nicholaswilde/relwatch/releases/download/v0.1.3/relwatch-0.1.3-arm-unknown-linux-musleabi.tar.gz"
+        sha256 "ad48b4207f2b4b1d85f126f58251bf36462f9cf5d584a7892a8c541d9ffb08f3"
       else
-        url "https://github.com/nicholaswilde/relwatch/releases/download/v0.1.2/relwatch-0.1.2-armv7-unknown-linux-musleabihf.tar.gz"
-        sha256 "5795583615c54c207f90bd9f20d1a8f9355a9b2a6c7c6b9597c34389682369f2"
+        url "https://github.com/nicholaswilde/relwatch/releases/download/v0.1.3/relwatch-0.1.3-armv7-unknown-linux-musleabihf.tar.gz"
+        sha256 "6a724d196cbc006c3c1facb96a6ab8faa3a38ff16f4a40c4f769fb6532834bee"
       end
     end
   end
