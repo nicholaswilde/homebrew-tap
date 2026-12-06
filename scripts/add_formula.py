@@ -43,7 +43,7 @@ def map_assets(assets):
         "macos_x86_64": [r"Darwin_x86_64", r"x86_64-apple-darwin"],
         "linux_arm64": [r"Linux_arm64", r"aarch64-unknown-linux-musl"],
         "linux_x86_64": [r"Linux_x86_64", r"x86_64-unknown-linux-musl"],
-        "linux_armv6": [r"Linux_armv6", r"arm-unknown-linux-gnueabihf"],
+        "linux_armv6": [r"Linux_armv6", r"arm-unknown-linux-gnueabihf", r"arm-unknown-linux-musleabi"],
         "linux_armv7": [r"Linux_armv7", r"armv7-unknown-linux-musleabihf"]
     }
     

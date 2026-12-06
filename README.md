@@ -34,6 +34,7 @@ brew install <formula>
 - `gatus-mcp-rs`: 🦀 A Rust implementation of a Gatus MCP server 🤖
 - `mdfm`: 📄 jq for Markdown frontmatter: query, mutate, delete, and validate YAML and TOML frontmatter without modifying the Markdown body 🔧
 - `proxmox-mcp-rs`: 🦀 A rust implementation of a proxmox MCP server. 🤖
+- `pvectl`: 🖥️ A fast, agent-friendly Rust CLI for Proxmox VE 🦀
 - `qbittorrent-mcp-rs`: 🧲 A qBittorrent MCP server written in Rust 🤖
 - `recipes-mcp-rs`: 🍳 An MCP server that imports recipes 🤖
 - `rescue-groups-mcp`: 🐶 An MCP server to interface with Rescue Groups written in Rust 🤖

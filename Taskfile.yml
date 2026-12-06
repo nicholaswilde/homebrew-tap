@@ -37,6 +37,7 @@ tasks:
       - task: audit:sysmqttd
       - task: audit:tfa
       - task: audit:relwatch
+      - task: audit:pvectl
 
   audit:adguardhome-mcp-rs:
     desc: Audit adguardhome-mcp-rs formula
@@ -122,3 +123,8 @@ tasks:
     desc: Audit relwatch formula
     cmds:
       - brew audit nicholaswilde/tap/relwatch
+
+  audit:pvectl:
+    desc: Audit pvectl formula
+    cmds:
+      - brew audit nicholaswilde/tap/pvectl
