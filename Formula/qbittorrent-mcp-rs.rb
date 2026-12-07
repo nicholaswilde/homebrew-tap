@@ -28,8 +28,8 @@ class QbittorrentMcpRs < Formula
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
       if Utils.safe_popen_read("uname", "-m").include?("armv6")
-        url "https://github.com/nicholaswilde/qbittorrent-mcp-rs/releases/download/v0.3.11/qbittorrent-mcp-rs-0.3.11-arm-unknown-linux-gnueabihf.tar.gz"
-        sha256 "7ced852ece2c299d3f330cd2c8a84a46618a25f8d86cb5c15ad79eacd6f5b21a"
+        url "https://github.com/nicholaswilde/qbittorrent-mcp-rs/releases/download/v0.3.11/qbittorrent-mcp-rs-0.3.11-arm-unknown-linux-musleabi.tar.gz"
+        sha256 "0827571562b47d3d581f448517b18bac303e4f7bc79fb41404a29385d36894b7"
       else
         url "https://github.com/nicholaswilde/qbittorrent-mcp-rs/releases/download/v0.3.11/qbittorrent-mcp-rs-0.3.11-armv7-unknown-linux-musleabihf.tar.gz"
         sha256 "63abda0c05be0a986d60110f9149a12affefd6405a255c3d3c309762c8659eae"
