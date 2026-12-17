@@ -8,31 +8,31 @@ class Pvectl < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/nicholaswilde/pvectl/releases/download/v0.1.8/pvectl-0.1.8-aarch64-apple-darwin.tar.gz"
-      sha256 "143f4bf881501d2cea627429f8ca2e597276caf696438d15e7fad0c61de006cd"
+      url "https://github.com/nicholaswilde/pvectl/releases/download/v0.1.9/pvectl-0.1.9-aarch64-apple-darwin.tar.gz"
+      sha256 "68f23646adfa0bcb39dad951e3119222e4f2b70581ced443015c57f315136f74"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/nicholaswilde/pvectl/releases/download/v0.1.8/pvectl-0.1.8-x86_64-apple-darwin.tar.gz"
-      sha256 "5f14dba8f7ee609b62fc1b81f54c81f393cd4741c6bd7dfcd6a41bb54f5e7c55"
+      url "https://github.com/nicholaswilde/pvectl/releases/download/v0.1.9/pvectl-0.1.9-x86_64-apple-darwin.tar.gz"
+      sha256 "ad6faf00cd304c2e0d288bb1e14a9ac72fa7ce5a1a2fe787fa5567768efd6739"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nicholaswilde/pvectl/releases/download/v0.1.8/pvectl-0.1.8-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "720688eb4fafb689dfa909c18e20561ec4652b19a6464ea950a86a765aa0b2bd"
+      url "https://github.com/nicholaswilde/pvectl/releases/download/v0.1.9/pvectl-0.1.9-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "04dabc8eddd2cf970eab526d58353322a794d03e6375796df63b8d40f0d3332c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/nicholaswilde/pvectl/releases/download/v0.1.8/pvectl-0.1.8-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "b55bb78985570180e646a8de3f124b44ec25adf8407741844e2b0b0978e5bb37"
+      url "https://github.com/nicholaswilde/pvectl/releases/download/v0.1.9/pvectl-0.1.9-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "acd352ab5d2c30987c066723649c682c0c68bf3959f683749dad2d8fb586c94e"
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
       if Utils.safe_popen_read("uname", "-m").include?("armv6")
-        url "https://github.com/nicholaswilde/pvectl/releases/download/v0.1.8/pvectl-0.1.8-arm-unknown-linux-musleabi.tar.gz"
-        sha256 "3af835fb59b78c1c6bcc2af5ef8731add7d40e822db336813cc9e99d36d4e029"
+        url "https://github.com/nicholaswilde/pvectl/releases/download/v0.1.9/pvectl-0.1.9-arm-unknown-linux-musleabi.tar.gz"
+        sha256 "2013d54ea0dbbc95a20a309a02ca0f36f9370ea2da530c6707ab5bc29697527d"
       else
-        url "https://github.com/nicholaswilde/pvectl/releases/download/v0.1.8/pvectl-0.1.8-armv7-unknown-linux-musleabihf.tar.gz"
-        sha256 "3176bc3f4b4f4d5aaffe66d1db06770d85ddf53a5a6fcf90500b0050d82450ef"
+        url "https://github.com/nicholaswilde/pvectl/releases/download/v0.1.9/pvectl-0.1.9-armv7-unknown-linux-musleabihf.tar.gz"
+        sha256 "6a6b1a93974eeb51cddc60976cfb9fd6108b8d50d4d5e3b461e3c2007c0637a8"
       end
     end
   end
