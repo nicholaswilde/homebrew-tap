@@ -8,31 +8,31 @@ class Tfa < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/nicholaswilde/tfa/releases/download/v0.1.18/tfa-0.1.18-aarch64-apple-darwin.tar.gz"
-      sha256 "4941b1719eb1e1d45bfb67210efd03af1d3683498e73985d59b49b9791121493"
+      url "https://github.com/nicholaswilde/tfa/releases/download/v0.1.19/tfa-0.1.19-aarch64-apple-darwin.tar.gz"
+      sha256 "faee82d27d46aa26a05213875bdcddc26b9f63fd24069b89c869f8b556583bf8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/nicholaswilde/tfa/releases/download/v0.1.18/tfa-0.1.18-x86_64-apple-darwin.tar.gz"
-      sha256 "09a3718268c4ebab3c2320fa14f2efdff75b557efa5353db8434d98c6cbc9d5b"
+      url "https://github.com/nicholaswilde/tfa/releases/download/v0.1.19/tfa-0.1.19-x86_64-apple-darwin.tar.gz"
+      sha256 "4afac74516af4a906734e1e639f24c2d3aa86bcf00c64d5922c7451f740f936d"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nicholaswilde/tfa/releases/download/v0.1.18/tfa-0.1.18-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "062d296d62f95a8d3da913d66cf38e4e50890ab18c6c6cc6718c0ae37b05b697"
+      url "https://github.com/nicholaswilde/tfa/releases/download/v0.1.19/tfa-0.1.19-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "6bc6c4bb346806562e974c45868fcc54b1829016055d24136cf78be4b294ccde"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/nicholaswilde/tfa/releases/download/v0.1.18/tfa-0.1.18-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "e997507acb53966acf3e857cce6f50aac0c6385cb954dab5ec6fb05875c20a67"
+      url "https://github.com/nicholaswilde/tfa/releases/download/v0.1.19/tfa-0.1.19-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "4d2fc7d205c0809b488abdf62c00bbfe94c327e097c57a66a9019cdb98fa8e98"
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
       if Utils.safe_popen_read("uname", "-m").include?("armv6")
-        url "https://github.com/nicholaswilde/tfa/releases/download/v0.1.18/tfa-0.1.18-arm-unknown-linux-musleabi.tar.gz"
-        sha256 "b300ec28c457fa89abf5e8606851e26eacdc9607b8629e7f5358612c1894c84f"
+        url "https://github.com/nicholaswilde/tfa/releases/download/v0.1.19/tfa-0.1.19-arm-unknown-linux-musleabi.tar.gz"
+        sha256 "a1bf6933d275bf8a3356822c3ffe0bbaaf8217449441589502c622c23acf47bb"
       else
-        url "https://github.com/nicholaswilde/tfa/releases/download/v0.1.18/tfa-0.1.18-armv7-unknown-linux-musleabihf.tar.gz"
-        sha256 "ebf994baa5a1213517b7b29b855527276239123409705284a95c344a8d84a506"
+        url "https://github.com/nicholaswilde/tfa/releases/download/v0.1.19/tfa-0.1.19-armv7-unknown-linux-musleabihf.tar.gz"
+        sha256 "d8cf9bfb4556d0d3c8a580a838204d8733f3c2773706131831c50e05cc8596de"
       end
     end
   end
