@@ -9,31 +9,31 @@ class CookDocs < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/nicholaswilde/cook-docs/releases/download/v0.10.3/cook-docs_0.10.3_Darwin_arm64.tar.gz"
-      sha256 "7f8e9587b3d942203fb69a1a981cc9b66653b1b4287d201059b425db1110299a"
+      url "https://github.com/nicholaswilde/cook-docs/releases/download/v0.10.4/cook-docs_0.10.4_Darwin_arm64.tar.gz"
+      sha256 "287f1d7d4fb7d219933247696b3d1b5af3e8389118de7f7c44680fd0e10c3fd2"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/nicholaswilde/cook-docs/releases/download/v0.10.3/cook-docs_0.10.3_Darwin_x86_64.tar.gz"
-      sha256 "fc99a34f84fcaebfb34de96f27866dd405f2d0b8176d3abb2f2c137aec0a50e9"
+      url "https://github.com/nicholaswilde/cook-docs/releases/download/v0.10.4/cook-docs_0.10.4_Darwin_x86_64.tar.gz"
+      sha256 "364054f56ec4a527593319b4d5ea5a8d8e24388fc1d11b06ae17141326742d10"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nicholaswilde/cook-docs/releases/download/v0.10.3/cook-docs_0.10.3_Linux_arm64.tar.gz"
-      sha256 "2ae8b5cfd08db90684bdff24bd1e02ff85afc190f7a19295b30944fd7b93bcb4"
+      url "https://github.com/nicholaswilde/cook-docs/releases/download/v0.10.4/cook-docs_0.10.4_Linux_arm64.tar.gz"
+      sha256 "ec6263579d0c9ccb70ff06cb0efa35aaf2da2f4f93445e80e8e91b6c6dddd7cf"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/nicholaswilde/cook-docs/releases/download/v0.10.3/cook-docs_0.10.3_Linux_x86_64.tar.gz"
-      sha256 "9527a8c8a67a0141135e9328572c6e7352bfeced082316b5db05be1aef6b0fa4"
+      url "https://github.com/nicholaswilde/cook-docs/releases/download/v0.10.4/cook-docs_0.10.4_Linux_x86_64.tar.gz"
+      sha256 "3f87be795a364d86b6ecde49b739ebad07e1d39ff1c26417a6d696c2b7b5a6af"
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
       if Utils.safe_popen_read("uname", "-m").include?("armv6")
-        url "https://github.com/nicholaswilde/cook-docs/releases/download/v0.10.3/cook-docs_0.10.3_Linux_armv6.tar.gz"
-        sha256 "6818e785d0a2f6aa1ab0519e5dfba141afd722c60bf048562e7e91f9b0939589"
+        url "https://github.com/nicholaswilde/cook-docs/releases/download/v0.10.4/cook-docs_0.10.4_Linux_armv6.tar.gz"
+        sha256 "983edff49c35b38a0709732088b99c6fe544dacc3fcd86e67297aaf176fd5868"
       else
-        url "https://github.com/nicholaswilde/cook-docs/releases/download/v0.10.3/cook-docs_0.10.3_Linux_armv7.tar.gz"
-        sha256 "e4cf212d0cee025123d681b4737b9d1ca46f855fdd1e43aea77ce23cd27a2a07"
+        url "https://github.com/nicholaswilde/cook-docs/releases/download/v0.10.4/cook-docs_0.10.4_Linux_armv7.tar.gz"
+        sha256 "9b8c369c57f9224f39a91cff8a0fcec8180a4613214bd2e84c653d3d3e140b8b"
       end
     end
   end
